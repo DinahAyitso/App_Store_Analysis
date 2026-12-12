@@ -1,0 +1,14 @@
+id,column,issue,evidence,questions_affected,severity,decision,assumption
+DQ-01,All,"Shifted row (missing Category, values moved one column left)",1 row,P1-P8,High,Drop the row,It can't be repaired reliably; 1 row has no effect on results
+DQ-02,All,Exact duplicate rows,483 rows,P1-P8,High,Drop exact duplicates,Identical rows are repeat captures
+DQ-03,App,Same app captured more than once with different values,523 apps,"P1, P2, P7, P8",High,Keep one row per app: the one with the highest Reviews,Highest review count = most recent capture
+DQ-04,Installs,"Stored as text ranges ('1,000,000+')",21 tiers,P1-P8,High,Convert to long (lower bound) and add an install tier,Lower bound represents the range
+DQ-05,Rating,Missing ratings stored as 'NaN',"1,474 rows (13.6%); 64.1% of apps with <1K installs","P3, P4, P5, P7, P8",High,Don't impute; leave out only from rating questions,"Missing = not yet rated, not a rating of 0"
+DQ-06,Rating,Ratings based on very few reviews,596 rated apps with <10 reviews,"P4, P5",Medium,Apply a minimum-review threshold in rating questions,A rating needs 10+ reviews to be reliable
+DQ-07,Price,Text with '$'; novelty apps above $100,20 apps above $100,"P3, P8",Medium,Convert to double; flag >$100 and leave out of price comparisons,"$100+ apps are novelties, not typical pricing"
+DQ-08,Size,Text in M/k; 'Varies with device',"1,695 rows unknown",P8,Medium,Convert to MB; set unknown to null and keep the rows,Unknown size isn't zero size
+DQ-09,Last Updated,Stored as text dates,range up to 2018-08-08,"P6, P8",Medium,Convert to date; days since the snapshot date,Recency is relative to the 2018 snapshot
+DQ-10,Type,Missing value 'NaN',1 row(s),P3,Low,Derive from Price (0 means Free),Price is the reliable signal
+DQ-11,Content Rating,"Very small groups (Adults only 18+, Unrated)",<5 apps each,P8,Low,Group into 'Other',Too small to analyse alone
+DQ-12,Genres,"Several genres in one field, separated by ';'",498 apps,None (not prioritised),Low,Keep as is; use the first genre if needed,The first genre is the main one
+DQ-13,Column names,Names contain spaces,4 columns,P1-P8,Low,Rename to snake_case,None

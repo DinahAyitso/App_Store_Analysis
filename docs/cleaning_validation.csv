@@ -1,0 +1,14 @@
+,violations,passed
+Row count matches,0,True
+Duplicate apps,0,True
+Nulls in required columns,0,True
+Rating outside 1-5,0,True
+rating_reliable inconsistent,0,True
+Installs not a valid tier,0,True
+Type and price disagree,0,True
+Negative price or reviews,0,True
+Size outside 0-100 MB,0,True
+Negative days since update,0,True
+Unexpected content rating,0,True
+Invalid category label,0,True
+Placeholder text left over,0,True

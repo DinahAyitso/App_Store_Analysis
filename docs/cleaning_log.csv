@@ -1,0 +1,18 @@
+issue,step,rows_before,rows_after,rows_removed,decision,severity
+DQ-01,Drop shifted row,10841,10840,1,Drop the row,High
+DQ-02,Drop exact duplicate rows,10840,10357,483,Drop exact duplicates,High
+DQ-01,Drop shifted row,10357,10840,-483,Drop the row,High
+DQ-02,Drop exact duplicate rows,10840,10357,483,Drop exact duplicates,High
+DQ-13,Rename to snake_case; trim whitespace,10357,10357,0,Rename to snake_case,Low
+DQ-13,Rename to snake_case; trim whitespace,10357,10357,0,Rename to snake_case,Low
+DQ-04,Installs text -> long (lower bound),10357,10357,0,Convert to long (lower bound) and add an install tier,High
+DQ-05,'NaN' ratings -> null,10357,10357,0,Don't impute; leave out only from rating questions,High
+DQ-07,Price text -> double,10357,10357,0,Convert to double; flag >$100 and leave out of price comparisons,Medium
+DQ-08,Size M/k -> MB; unknown -> null,10357,10357,0,Convert to MB; set unknown to null and keep the rows,Medium
+DQ-09,Last Updated text -> date,10357,10357,0,Convert to date; days since the snapshot date,Medium
+DQ-10,Missing Type derived from price,10357,10357,0,Derive from Price (0 means Free),Low
+DQ-03,Keep one row per app (highest reviews),10357,9659,698,Keep one row per app: the one with the highest Reviews,High
+DQ-06,Flag reliable ratings (10+ reviews),9659,9659,0,Apply a minimum-review threshold in rating questions,Medium
+DQ-07,Flag novelty prices (> $100),9659,9659,0,Convert to double; flag >$100 and leave out of price comparisons,Medium
+DQ-11,Group rare content ratings into 'Other',9659,9659,0,Group into 'Other',Low
+DQ-12,Add primary_genre,9659,9659,0,Keep as is; use the first genre if needed,Low

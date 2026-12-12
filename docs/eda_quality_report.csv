@@ -1,0 +1,14 @@
+,current_type,expected_type,distinct,missing,missing_%,examples
+App,string,string,9659,0,0.0,Coloring book moana | Smoke Effect Photo Maker - Smoke Editor | Tattoo Name On My Photo Editor
+Category,string,category,33,0,0.0,BOOKS_AND_REFERENCE | PHOTOGRAPHY | PERSONALIZATION
+Rating,string,double,40,1474,13.6,3.4 | 1.6 | 1.2
+Reviews,string,long,6001,0,0.0,967 | 215644 | 167
+Size,string,double (MB),461,1695,15.6,12M | 39M | 8.0M
+Installs,string,long (tier),21,0,0.0,"10,000,000+ | 100,000,000+ | 1,000+"
+Type,string,category,3,1,0.0,NaN | Paid | Free
+Price,string,double,92,0,0.0,$24.99 | $15.99 | $33.99
+Content Rating,string,category,6,0,0.0,Adults only 18+ | Everyone | Everyone 10+
+Genres,string,category (multi-value),119,0,0.0,Art & Design;Creativity | Education;Education | Libraries & Demo
+Last Updated,string,date,1377,0,0.0,"July 3, 2018 | October 27, 2017 | March 21, 2018"
+Current Ver,string,string,2832,1467,13.5,1.1 | 6.1.61.1 | 1.2
+Android Ver,string,string,34,1364,12.6,6.0 and up | 4.0.3 - 7.1.1 | 5.0 - 8.0
