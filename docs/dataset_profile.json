@@ -1,0 +1,63 @@
+{
+  "generated_utc": "2026-12-12T09:58:57+00:00",
+  "environment": {
+    "os": "Windows-10-10.0.22631-SP0",
+    "python": "3.11.18",
+    "java": "openjdk version \"17.0.21\" 2026-10-20",
+    "JAVA_HOME": "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.21.9-hotspot\\",
+    "pyspark": "4.2.1",
+    "pandas": "2.3.3",
+    "numpy": "2.4.6",
+    "pyarrow": "26.0.1",
+    "spark": "4.2.1",
+    "master": "local[*]"
+  },
+  "source": {
+    "origin": "Kaggle - Google Play Store Apps (kaggle.com/datasets/lava18/google-play-storeA-apps)",
+    "file": "google_play_store_dataset.csv",
+    "format": "CSV, comma-delimited, header row, UTF-8",
+    "size_kb": 1328.3,
+    "sha256": "3e438f48161961933d26e99a8d9fc8ed79edfaa9fb34f8838e1ab4ec7a9fab91",
+    "file_modified_utc": "2026-12-12T08:38:17+00:00"
+  },
+  "shape": {
+    "rows": 10841,
+    "columns": 13
+  },
+  "columns": [
+    "App",
+    "Category",
+    "Rating",
+    "Reviews",
+    "Size",
+    "Installs",
+    "Type",
+    "Price",
+    "Content Rating",
+    "Genres",
+    "Last Updated",
+    "Current Ver",
+    "Android Ver"
+  ],
+  "missing_values": {
+    "App": 0,
+    "Category": 0,
+    "Rating": 1474,
+    "Reviews": 0,
+    "Size": 0,
+    "Installs": 0,
+    "Type": 1,
+    "Price": 0,
+    "Content Rating": 1,
+    "Genres": 0,
+    "Last Updated": 0,
+    "Current Ver": 8,
+    "Android Ver": 3
+  },
+  "integrity_checks": {
+    "unparseable rows (_corrupt_record)": 1,
+    "exact duplicate rows": 483,
+    "distinct app names": 9660,
+    "rows with invalid Category": 1
+  }
+}
